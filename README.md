@@ -25,7 +25,7 @@ Free daily job-alert emails. You set your search once; every morning it scans ~1
 
 | Project | What it is |
 |---|---|
-| **[Gaps of Apps](https://gapsofappsbyyugal.vercel.app)** · [live](https://gapsofappsbyyugal.vercel.app) | Reads 53,500 Play Store reviews of 208 top apps across 20 countries, finds what users keep complaining about and turns it into 100 scored product ideas. A story-style report, free to run. |
+| **[Gaps of Apps](https://github.com/yugalagrawal/gaps-of-apps)** · [live](https://gapsofappsbyyugal.vercel.app) | Reads 53,500 Play Store reviews of 208 top apps across 20 countries, finds what users keep complaining about and turns it into 100 scored product ideas. A story-style report, free to run. |
 | **[Logistics Radar](https://github.com/yugalagrawal/logistics-radar)** | Reads 40+ logistics news feeds daily, an LLM scores what matters, and a digest lands on Telegram or email. Built in under 30 minutes, runs free on GitHub Actions. |
 | **[YouGirl](https://github.com/yugalagrawal/yougirl)** · [live](https://yougirl.vercel.app) | Solo-built D2C skincare store: AI skin quiz, COD checkout, admin panel and search, at ₹0/month. |
 | **[Bros Tracker](https://github.com/yugalagrawal/bros-tracker)** · [live](https://bros-tracker.vercel.app) | Gamified habit tracker for a friend group: streaks, peer-approved logs, live leaderboard. PWA. |
