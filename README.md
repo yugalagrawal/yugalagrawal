@@ -16,7 +16,7 @@ I skip the wireframe stage. I go straight to clickable, working products (real d
 ## 🚀 Live product
 
 ### [JobPing](https://github.com/yugalagrawal/jobping) · [jobpingbyyugal.vercel.app](https://jobpingbyyugal.vercel.app)
-Free daily job-alert emails. You set your search once; every morning it scans ~12,000 openings across 58 company career pages and 6 remote boards, filters by title, seniority, city and the **years of experience written in the job post**, and emails the 25 best new matches. Real users, ₹0 to run.
+Free daily job-alert emails. You set your search once; every morning it scans ~12,000 openings across 58 company career pages and 6 remote boards, filters by title, seniority, city and the **years of experience written in the job post**, and emails the 25 best new matches. Real users, ₹0 to run, with a Not-for-me inbox, date sorting and an installable mobile dashboard.
 `Next.js 16` `React 19` `TypeScript` `Supabase` `GitHub Actions` `Tailwind 4`
 
 ---
@@ -25,6 +25,7 @@ Free daily job-alert emails. You set your search once; every morning it scans ~1
 
 | Project | What it is |
 |---|---|
+| **[Gaps of Apps](https://gapsofappsbyyugal.vercel.app)** · [live](https://gapsofappsbyyugal.vercel.app) | Reads 53,500 Play Store reviews of 208 top apps across 20 countries, finds what users keep complaining about and turns it into 100 scored product ideas. A story-style report, free to run. |
 | **[Logistics Radar](https://github.com/yugalagrawal/logistics-radar)** | Reads 40+ logistics news feeds daily, an LLM scores what matters, and a digest lands on Telegram or email. Built in under 30 minutes, runs free on GitHub Actions. |
 | **[YouGirl](https://github.com/yugalagrawal/yougirl)** · [live](https://yougirl.vercel.app) | Solo-built D2C skincare store: AI skin quiz, COD checkout, admin panel and search, at ₹0/month. |
 | **[Bros Tracker](https://github.com/yugalagrawal/bros-tracker)** · [live](https://bros-tracker.vercel.app) | Gamified habit tracker for a friend group: streaks, peer-approved logs, live leaderboard. PWA. |
